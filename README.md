@@ -28,8 +28,6 @@ Main files:
 - `skills/agent-project-bootstrap/scripts/bootstrap_agent_project.py`
 - `skills/agent-project-bootstrap/references/`
 
-## Notes
+## License
 
-- No open-source license file has been added yet.
-- If you want this repository to be formally open source, add a license such as
-  MIT, Apache-2.0, or GPL-3.0 before broad distribution.
+MIT
